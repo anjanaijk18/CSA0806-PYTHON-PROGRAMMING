@@ -1,0 +1,69 @@
+Activity: Program Execution, Algorithms and Pseudocode – Practice and Application
+
+Task 1: Write algorithms
+
+1. Algorithm to calculate the area of a rectangle
+
+Steps:
+
+1.Start.
+2.Read the length and width.
+3.Calculate area = length × width.
+4.Display the area.
+5.Stop.
+
+Python Program:
+
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+
+area = length * width
+
+print("Area of Rectangle =", area)
+
+2. Algorithm to calculate the average of three marks
+
+Steps:
+
+1.Start.
+2.Read three marks.
+3.Calculate their total.
+4.Calculate the average by dividing the total by 3.
+5.Display the average.
+6.Stop.
+
+Python Program:
+
+mark1 = float(input("Enter first mark: "))
+mark2 = float(input("Enter second mark: "))
+mark3 = float(input("Enter third mark: "))
+
+total = mark1 + mark2 + mark3
+average = total / 3
+
+print("Total =", total)
+print("Average =", average)
+
+3. Algorithm to find the largest of two numbers
+
+Steps:
+
+1.Start.
+2.Read two numbers A and B.
+3.Compare A and B.
+4.If A is greater, display A.
+5.Otherwise, if B is greater, display B.
+6.If both are equal, display that both are equal.
+7.Stop.
+
+Python Program:
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+if a > b:
+    print("Largest number =", a)
+elif b > a:
+    print("Largest number =", b)
+else:
+    print("Both numbers are equal")
