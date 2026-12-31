@@ -1,0 +1,64 @@
+Task 1: Draw flowcharts
+
+1. Flowchart to check positive or negative number
+
+Steps:
+
+1.Start.
+2.Input a number.
+3.Check whether the number is greater than zero.
+4.If yes, print Positive.
+5.If no, check whether the number is less than zero.
+6.If yes, print Negative; otherwise, print Zero.
+7.Stop.
+
+Python Program:
+
+num = int(input("Enter a number: "))
+if num > 0:
+    print("Positive number")
+elif num < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
+2. Flowchart to find the largest of three numbers
+
+Steps:
+
+1.Start.
+2.Input three numbers A, B and C.
+3.Compare A with B and C.
+4.If A is largest, print A.
+5.Otherwise, compare B and C.
+6.Print the largest number.
+7.Stop.
+
+Python Program:
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+if a >= b and a >= c:
+    print("Largest =", a)
+elif b >= a and b >= c:
+    print("Largest =", b)
+else:
+    print("Largest =", c)
+
+3. Flowchart for addition of two numbers
+
+Steps:
+
+1.Start.
+2.Input two numbers A and B.
+3.Calculate sum = A + B.
+4.Display the sum.
+5.Stop.
+
+Python Program:
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+sum = a + b
+print("Addition =", sum)
