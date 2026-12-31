@@ -1,0 +1,13 @@
+Task 3: Convert pseudocode into Python
+
+Python Program:
+
+mark1 = 80
+mark2 = 90
+mark3 = 70
+
+total = mark1 + mark2 + mark3
+average = total / 3
+
+print("Total =", total)
+print("Average =", average)
