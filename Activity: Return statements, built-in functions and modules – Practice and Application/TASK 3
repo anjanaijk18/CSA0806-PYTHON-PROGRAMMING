@@ -1,0 +1,9 @@
+Task 3: Use math.sqrt(), math.factorial() and math.pi
+
+import math
+
+num = 5
+
+print("Square root:", math.sqrt(num))
+print("Factorial:", math.factorial(num))
+print("Value of Pi:", math.pi)
