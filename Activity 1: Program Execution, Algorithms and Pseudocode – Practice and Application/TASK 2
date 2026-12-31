@@ -1,0 +1,16 @@
+Task 2: Write pseudocode for total and average
+
+Pseudocode:
+
+BEGIN
+
+INPUT mark1, mark2, mark3
+
+total = mark1 + mark2 + mark3
+
+average = total / 3
+
+PRINT total
+PRINT average
+
+END
