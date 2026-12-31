@@ -1,0 +1,24 @@
+Task 2: Correct syntax, runtime and logical errors
+
+1. Corrected program
+
+x = 15
+if x > 10:
+    print("Greater")
+
+2. Runtime Error
+
+Correct Program:
+
+a = 10
+b = 2
+print(a / b)
+
+3. Logical Error
+
+Correct Program:
+
+a = 10
+b = 20
+average = (a + b) / 2
+print("Average =", average)
