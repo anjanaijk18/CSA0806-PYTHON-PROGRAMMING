@@ -1,0 +1,17 @@
+Task 3: Program tracing
+
+Given:
+x = 5
+y = 10
+x = x + 2
+y = y - 3
+
+Python Program:
+
+x = 5
+y = 10
+x = x + 2
+y = y - 3
+print("Final x =", x)
+print("Final y =", y)
+print("x + y =", x + y)
