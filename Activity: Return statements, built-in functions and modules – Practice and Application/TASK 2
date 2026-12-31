@@ -1,0 +1,10 @@
+Task 2: Display maximum, minimum, sum, average and length for five numbers
+
+numbers = [10, 20, 30, 40, 50]
+
+print("Numbers:", numbers)
+print("Maximum:", max(numbers))
+print("Minimum:", min(numbers))
+print("Sum:", sum(numbers))
+print("Average:", sum(numbers) / len(numbers))
+print("Length:", len(numbers))
